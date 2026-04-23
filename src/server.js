@@ -1,6 +1,14 @@
 const app = require('./app');
 const sequelize = require('./config/db');
 const logger = require('./utils/logger');
+const fs = require('fs');
+const path = require('path');
+
+// Ensure logs directory exists
+const logsDir = path.join(__dirname, '../logs');
+if (!fs.existsSync(logsDir)) {
+  fs.mkdirSync(logsDir);
+}
 
 const PORT = process.env.PORT || 3000;
 
