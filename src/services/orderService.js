@@ -1,5 +1,5 @@
 const { Order, OrderItem, Ticket, Product, sequelize } = require('../models');
-const { createTransaction } = require('../utils/payment');
+const paymentUtils = require('../utils/payment');
 
 class OrderService {
   async createOrder(userId, items, user) {
@@ -37,7 +37,7 @@ class OrderService {
         }, { transaction: t });
       }
 
-      const payment = await createTransaction(order.id, totalAmount, user);
+      const payment = await paymentUtils.createTransaction(order.id, totalAmount, user);
       
       await order.update({
         paymentToken: payment.token,

@@ -35,6 +35,14 @@ app.use((req, res, next) => {
 const routes = require('./routes');
 app.use('/api/v1', routes);
 
+// 404 Handler
+app.use((req, res, next) => {
+  res.status(404).json({
+    status: 'error',
+    message: 'Route not found'
+  });
+});
+
 // Error Handling Middleware
 app.use((err, req, res, next) => {
   logger.error(err.stack);

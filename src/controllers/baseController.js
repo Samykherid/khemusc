@@ -1,4 +1,4 @@
-const { uploadToCloudinary } = require('../utils/cloudinary');
+const { uploadToImageKit } = require('../utils/imagekit');
 const fs = require('fs');
 
 class BaseController {
@@ -30,7 +30,7 @@ class BaseController {
       if (req.user) data.createdBy = req.user.id;
       
       if (req.file) {
-        data.imageUrl = await uploadToCloudinary(req.file);
+        data.imageUrl = await uploadToImageKit(req.file);
         if (req.file.mimetype.startsWith('video')) data.videoUrl = data.imageUrl;
         if (req.file.mimetype.startsWith('audio')) data.musicUrl = data.imageUrl;
         fs.unlinkSync(req.file.path);
@@ -47,7 +47,7 @@ class BaseController {
     try {
       const data = { ...req.body };
       if (req.file) {
-        data.imageUrl = await uploadToCloudinary(req.file);
+        data.imageUrl = await uploadToImageKit(req.file);
         fs.unlinkSync(req.file.path);
       }
 

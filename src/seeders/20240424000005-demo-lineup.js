@@ -10,7 +10,7 @@ module.exports = {
         artist_name: 'Tulus',
         stage: 'Panggung Utama',
         performance_time: new Date('2024-05-24T20:00:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/tulus.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -19,7 +19,7 @@ module.exports = {
         artist_name: 'Raisa',
         stage: 'Panggung Mega',
         performance_time: new Date('2024-05-24T21:30:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/raisa.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -28,7 +28,7 @@ module.exports = {
         artist_name: 'Sheila on 7',
         stage: 'Panggung Utama',
         performance_time: new Date('2024-05-25T19:00:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/so7.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -37,7 +37,7 @@ module.exports = {
         artist_name: 'Dewa 19',
         stage: 'Panggung Utama',
         performance_time: new Date('2024-05-25T22:00:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/dewa.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -46,7 +46,7 @@ module.exports = {
         artist_name: 'Isyana Sarasvati',
         stage: 'Panggung Seni',
         performance_time: new Date('2024-05-26T18:30:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/isyana.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -55,7 +55,7 @@ module.exports = {
         artist_name: 'Hindia',
         stage: 'Panggung Alternatif',
         performance_time: new Date('2024-05-26T20:00:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/hindia_artist.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -64,7 +64,7 @@ module.exports = {
         artist_name: 'Yura Yunita',
         stage: 'Panggung Mega',
         performance_time: new Date('2024-05-26T21:00:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/yura.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -73,7 +73,7 @@ module.exports = {
         artist_name: 'Vierratale',
         stage: 'Panggung Nostalgia',
         performance_time: new Date('2024-09-22T17:00:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/vierra.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -82,7 +82,7 @@ module.exports = {
         artist_name: 'Noah',
         stage: 'Panggung Utama',
         performance_time: new Date('2024-09-22T20:30:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/noah.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -91,7 +91,7 @@ module.exports = {
         artist_name: 'Pamungkas',
         stage: 'Panggung Senja',
         performance_time: new Date('2024-09-22T19:00:00Z'),
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/pamungkas.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_at: new Date(),
         updated_at: new Date()
       }

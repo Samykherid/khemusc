@@ -11,7 +11,7 @@ module.exports = {
         description: 'Kaos official album Manusia warna hitam bahan katun premium.',
         price: 250000,
         stock: 50,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/tulus_merch.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -21,7 +21,7 @@ module.exports = {
         description: 'Hoodie warna navy dengan bordir logo Sheila on 7.',
         price: 450000,
         stock: 30,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/so7_hoodie.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -31,7 +31,7 @@ module.exports = {
         description: 'Topi model baseball dengan logo festival warna-warni.',
         price: 150000,
         stock: 100,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/sf_hat.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -41,7 +41,7 @@ module.exports = {
         description: 'Tas kanvas dengan desain artwork Menari dengan Bayangan.',
         price: 120000,
         stock: 80,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/hindia_tote.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -51,7 +51,7 @@ module.exports = {
         description: 'Kumpulan stiker desain eksklusif band Noah.',
         price: 50000,
         stock: 200,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/noah_stickers.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -61,7 +61,7 @@ module.exports = {
         description: 'Gantungan kunci logam dengan bentuk logo Baladewa.',
         price: 75000,
         stock: 150,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/dewa_keychain.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -71,7 +71,7 @@ module.exports = {
         description: 'Poster ukuran A2 dengan jajaran penampil festival.',
         price: 85000,
         stock: 120,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/jjf_poster.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -81,7 +81,7 @@ module.exports = {
         description: 'Botol minum stainless steel dengan grafir nama Raisa.',
         price: 180000,
         stock: 40,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/raisa_tumblr.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -91,7 +91,7 @@ module.exports = {
         description: 'Tali id card dengan desain festival Soundrenaline.',
         price: 35000,
         stock: 300,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/sound_lanyard.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       },
@@ -101,7 +101,7 @@ module.exports = {
         description: 'Edisi terbatas kaset pita album perdana Pamungkas.',
         price: 150000,
         stock: 20,
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/pamungkas_cassette.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/guitar_CmzQDjb64.png',
         created_at: new Date(),
         updated_at: new Date()
       }

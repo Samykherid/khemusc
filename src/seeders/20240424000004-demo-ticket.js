@@ -15,7 +15,7 @@ module.exports = {
         quota: 5000,
         event_date: new Date('2024-05-24T10:00:00Z'),
         location: 'JIExpo Kemayoran, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/javajazz.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -28,7 +28,7 @@ module.exports = {
         quota: 10000,
         event_date: new Date('2024-09-02T12:00:00Z'),
         location: 'Allianz Ecopark Ancol, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/soundrenaline.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -41,7 +41,7 @@ module.exports = {
         quota: 8000,
         event_date: new Date('2024-07-21T14:00:00Z'),
         location: 'GBK Sports Complex Senayan, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/wtf.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -54,7 +54,7 @@ module.exports = {
         quota: 15000,
         event_date: new Date('2024-10-04T15:00:00Z'),
         location: 'Gambir Expo Kemayoran, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/synchronize.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -67,7 +67,7 @@ module.exports = {
         quota: 12000,
         event_date: new Date('2024-09-22T13:00:00Z'),
         location: 'Gambir Expo Kemayoran, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/pestapora.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -80,7 +80,7 @@ module.exports = {
         quota: 3000,
         event_date: new Date('2024-06-15T19:00:00Z'),
         location: 'JIExpo Hall, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/tulus_concert.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -93,7 +93,7 @@ module.exports = {
         quota: 2500,
         event_date: new Date('2024-08-20T20:00:00Z'),
         location: 'The Hall Senayan City, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/raisa_concert.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -106,7 +106,7 @@ module.exports = {
         quota: 20000,
         event_date: new Date('2024-07-28T19:30:00Z'),
         location: 'Gelora Bung Karno, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/sheilaon7.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -119,7 +119,7 @@ module.exports = {
         quota: 1000,
         event_date: new Date('2024-05-10T20:00:00Z'),
         location: 'M Bloc Space, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/hindia.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()
@@ -132,7 +132,7 @@ module.exports = {
         quota: 40000,
         event_date: new Date('2024-11-12T19:00:00Z'),
         location: 'Gelora Bung Karno, Jakarta',
-        image_url: 'https://res.cloudinary.com/demo/image/upload/v1/dewa19.jpg',
+        image_url: 'https://ik.imagekit.io/bhn4xsibhn/samples/poster_9M4QF3s9Y.png',
         created_by: adminId,
         created_at: new Date(),
         updated_at: new Date()

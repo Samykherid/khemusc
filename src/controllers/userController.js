@@ -1,5 +1,5 @@
 const userService = require('../services/userService');
-const { uploadToCloudinary } = require('../utils/cloudinary');
+const { uploadToImageKit } = require('../utils/imagekit');
 const fs = require('fs');
 
 class UserController {
@@ -17,7 +17,7 @@ class UserController {
       const updateData = { ...req.body };
       
       if (req.file) {
-        const avatarUrl = await uploadToCloudinary(req.file);
+        const avatarUrl = await uploadToImageKit(req.file);
         updateData.avatarUrl = avatarUrl;
         fs.unlinkSync(req.file.path); // Remove local file
       }

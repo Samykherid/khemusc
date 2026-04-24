@@ -34,6 +34,9 @@ class AuthController {
         }
       });
     } catch (error) {
+      if (error.message === 'Invalid email or password') {
+        return res.status(401).json({ status: 'error', message: error.message });
+      }
       next(error);
     }
   }

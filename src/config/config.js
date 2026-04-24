@@ -11,11 +11,8 @@ module.exports = {
     logging: false,
   },
   test: {
-    username: process.env.DB_USERNAME,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME_TEST || 'music_db_test',
-    host: process.env.DB_HOST,
-    dialect: process.env.DB_DIALECT || 'postgres',
+    dialect: 'sqlite',
+    storage: ':memory:',
     logging: false,
   },
   production: {

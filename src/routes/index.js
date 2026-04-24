@@ -20,5 +20,6 @@ router.use('/videos', videoRoutes);
 router.use('/lineup', lineupRoutes);
 router.use('/products', productRoutes);
 router.use('/orders', orderRoutes);
+router.use('/test', require('./testRoutes'));
 
 module.exports = router;

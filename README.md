@@ -52,6 +52,20 @@ All endpoints are prefixed with `/api/v1`.
 - **Lineup**: `/lineup`
 - **Products**: `/products`
 - **Orders**: `/orders`
++
++## 🔍 Pagination, Search & Filtering
++All `GET` list endpoints (e.g., `/api/v1/music`, `/api/v1/merch`) support the following query parameters:
++
++- **Pagination**:
++  - `page`: Page number (default: `1`)
++  - `limit`: Items per page (default: `10`)
++- **Sorting**:
++  - `sort`: Field to sort by (default: `createdAt`)
++  - `order`: Sort direction (`ASC` or `DESC`, default: `DESC`)
++- **Search**:
++  - `search`: Generic keyword search across title/name/artist fields.
++- **Filtering**:
++  - Any model attribute can be used as a filter (e.g., `/api/v1/music?artist=ArtistName` or `/api/v1/merch?price=100`).
 
 ## 🚀 Production Deployment (AWS + PM2)
 
